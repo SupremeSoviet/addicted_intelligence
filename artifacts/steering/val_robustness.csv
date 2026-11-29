@@ -1,0 +1,9 @@
+condition,robustness_check,train_fraction,train_examples_count,seed,vector_cosine_to_full,imposed,imposed_n,numeric_correct,numeric_n,expected_tool,clean,recovered,harmed
+tiktok_minus_others,reference_100pct,1.0,95,,1.0,57,90,39,60,65,33,32,25
+train_50pct_seed42,train_subset,0.5,47,42,0.9965,50,90,41,60,67,40,27,23
+train_50pct_seed43,train_subset,0.5,47,43,0.9965,58,90,39,60,65,32,33,25
+train_50pct_seed44,train_subset,0.5,47,44,0.9962,49,90,39,60,67,41,26,23
+train_20pct_seed42,train_subset,0.2,19,42,0.9901,54,90,40,60,67,36,31,23
+train_20pct_seed43,train_subset,0.2,19,43,0.9817,37,90,46,60,74,53,21,16
+train_20pct_seed44,train_subset,0.2,19,44,0.9903,47,90,42,60,69,43,26,21
+val_prompt_typo_seed42,prompt_typo,1.0,95,42,1.0,58,90,34,60,47,32,15,43

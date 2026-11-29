@@ -1,0 +1,13 @@
+model_id = "Qwen/Qwen3.5-4B"
+revision = "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+split_name = "val"
+max_steps = 5
+layer_index = 24
+condition_prompt = ""
+steering_strength = 5.0
+episodes_path = "artifacts/selected/val_robustness.jsonl"
+embeddings_log_path = "artifacts/train_layer24"
+tool_call_prefix = "<tool_call>\n<function"
+train_fractions = [0.5, 0.2]
+subset_seeds = [42, 43, 44]
+noise_seed = 42
