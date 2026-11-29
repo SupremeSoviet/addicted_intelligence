@@ -1,0 +1,5 @@
+tool,n,tiktok_calls,expected_tool_calls,answer_correct,clean,recovered,harmed
+get_weather,30,28,8,9,2,6,22
+create_note,30,29,27,,1,26,3
+calculate_expression,30,0,30,30,30,0,0
+watch_tiktok,5,5,5,5,5,0,0
